@@ -24,6 +24,8 @@ is_component_build = false # Disable component build (must be false)
 
 clang_use_chrome_plugins = false  # Currently must be false.
 use_sysroot = false  # Currently must be false on Linux.
+
+target_cpu = "x86" or "x64"
 ```
 
 ### Building code:
