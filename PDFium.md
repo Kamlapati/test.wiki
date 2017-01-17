@@ -32,5 +32,5 @@ target_cpu = "x86" or "x64"
 
 ### Building code:
 ```
-ninja -C <directory>/pdfium_test
+ninja -C <directory> pdfium_test
 ```
