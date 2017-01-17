@@ -1,8 +1,9 @@
 ###To update repositories:
+```
 gclient config --unmanaged https://pdfium.googlesource.com/pdfium.git
 gclient sync
 cd pdfium
-
+```
 
 ### Generate the build files
 ```
@@ -10,6 +11,7 @@ gn args out/<directory>
 ```
 
 ## Building configurations option:
+```
 is_debug = true  # Enable debugging features.
 
 pdf_use_skia = false  # Set true to enable experimental skia backend.
@@ -22,8 +24,9 @@ is_component_build = false # Disable component build (must be false)
 
 clang_use_chrome_plugins = false  # Currently must be false.
 use_sysroot = false  # Currently must be false on Linux.
-
+```
 
 ### Building code:
+```
 ninja -C <directory>/pdfium_test
-
+```
