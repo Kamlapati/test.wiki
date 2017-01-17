@@ -5,7 +5,9 @@ cd pdfium
 
 
 ### Generate the build files
-gn args out/"<directory>" 
+```
+gn args out/<directory> 
+```
 
 ## Building configurations option:
 is_debug = true  # Enable debugging features.
