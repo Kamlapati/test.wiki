@@ -13,7 +13,7 @@ gn args out/<directory>
 ## Building configurations option:
 ```
 is_debug = true  # Enable debugging features.
-symbol_level =3  # higher values add more symbols
+symbol_level =2  # higher values add more symbols. symbol_level >= -1 && symbol_level <= 2, "Invalid symbol_level"
 
 pdf_use_skia = false  # Set true to enable experimental skia backend.
 pdf_use_skia_paths = false  # Set true to enable experimental skia backend (paths only).
