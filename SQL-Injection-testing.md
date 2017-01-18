@@ -1,6 +1,6 @@
 ##Payload to test SQL Injection conditions
 ```
-'            - used in SQL as string terminator   
+' or "       - used in SQL as string terminator   
 ;            - used to end a SQL statement
 -- or /**/  - comment delimiters
 'AND' or 'OR' - SQL keywords to modify a query
