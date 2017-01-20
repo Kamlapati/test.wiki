@@ -7,3 +7,8 @@ git show COMMIT
 ```  
 git reset --hard COMMIT
 ```
+
+####To rollback 10 commits back:
+```
+git reset --hard HEAD~10
+```
