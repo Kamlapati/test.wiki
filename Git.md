@@ -12,3 +12,8 @@ git reset --hard COMMIT
 ```
 git reset --hard HEAD~10
 ```
+
+####To show repo version:
+```
+git describe --tags
+```
