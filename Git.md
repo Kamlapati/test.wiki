@@ -23,3 +23,12 @@ git describe --tags
 git reflog
 git checkout <hash of a commit>
 ```
+
+
+####git to a tag:
+```
+git clone repo-name 
+git tag -l  // list tags
+git checkout tags/<tag_name>    //checkout a specific tag
+git checkout tags/<tag_name> -b <branch_name>   //checkout and create a branch
+```
