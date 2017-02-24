@@ -17,3 +17,9 @@ git reset --hard HEAD~10
 ```
 git describe --tags
 ```
+
+####To forth and back repo version:
+```
+git reflog
+git checkout <hash of a commit>
+```
