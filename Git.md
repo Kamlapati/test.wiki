@@ -15,6 +15,10 @@ git reset --hard HEAD~10
 
 ####To show repo version:
 ```
+find tag contain patch
+```
+git tag --contains commit-hash
+```
 git describe --tags
 ```
 
