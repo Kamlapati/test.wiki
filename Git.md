@@ -15,10 +15,6 @@ git reset --hard HEAD~10
 
 ####To show repo version:
 ```
-find tag contain patch
-```
-git tag --contains commit-hash
-```
 git describe --tags
 ```
 
@@ -35,4 +31,9 @@ git clone repo-name
 git tag -l  // list tags
 git checkout tags/<tag_name>    //checkout a specific tag
 git checkout tags/<tag_name> -b <branch_name>   //checkout and create a branch
+```
+
+find tag contain patch
+```
+git tag --contains commit-hash
 ```
