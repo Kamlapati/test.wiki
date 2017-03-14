@@ -9,3 +9,12 @@ shell cat /proc/procID/maps
 
 info proc mappings
 ```
+
+#### ignore bp 
+
+```
+ignore 3 1000000   # set ignore count very high. 3 is bp number
+
+info break 3       # tells you how many times the breakpoint has been hit, 
+                      # which is exactly the count you want
+```
