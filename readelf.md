@@ -18,3 +18,9 @@ readelf -l filename
 readelf -d ./fullrelro | grep "BIND"  #BIND_NOW indicates that the binary is using full-RELRO
 ```
 
+#Objdump
+
+```
+objdump -h filename
+objdump -s -j .dtors filename 
+```
