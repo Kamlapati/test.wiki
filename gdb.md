@@ -9,6 +9,13 @@ shell cat /proc/procID/maps
 
 info proc mappings
 ```
+#### hooking addresses 
+```
+define hook-stop
+   >x/64wx addresses
+   >end
+```
+
 
 #### ignore bp 
 
